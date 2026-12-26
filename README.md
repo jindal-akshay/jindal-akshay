@@ -2,9 +2,8 @@
 
 ## Hi there 👋
 
-I am **Akshay Jindal** an aspiring devotee with limited technical skills. My goal is to use my knowledge to help perform seva for Braj *land of Radha Rani*
+I am **Akshay Jindal** an aspiring devotee with limited technical skills. My goal is to use my knowledge to help perform seva for Braj, *land of Radha Rani*
 
-Nittany Lion @ Penn State & Roar-ee Lion @ Columbia University :lion: 
 
 
 ---
