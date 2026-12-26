@@ -1,4 +1,4 @@
-<img width="678" height="452" alt="image" src="https://github.com/user-attachments/assets/7bac2463-dc1c-4495-81c0-8722cf0fc643" />![Banner Image](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJp5v4K3QdgnvpqKgMhOHoZ2dQbpLBGKY7c56cCrSR7A&s=10)
+<img width="678" height="452" alt="image" src="https://github.com/user-attachments/assets/7bac2463-dc1c-4495-81c0-8722cf0fc643" />![Banner Image]()
 
 ## Hi there 👋
 
