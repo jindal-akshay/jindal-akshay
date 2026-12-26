@@ -10,7 +10,7 @@ Nittany Lion @ Penn State & Roar-ee Lion @ Columbia University :lion:
 ---
 
 - 🛕 Working as **Volunteer** at [Shri Radha Ras Mandir](https://shriradharasmandir.org/)
-- 🤔 Worked as a **Technical Account Manager at Yardi Systems
+- 🤔 Worked as a **Technical Account Manager** at Yardi Systems
 - 🌱 Looking to apply my background to help preserve culture and land of Barsana. 
 - 💬 Ask me about **My Guru [Ramesh Baba Maharaj](https://en.wikipedia.org/wiki/Ramesh_Babaji_Maharaj/)**
 - 📫 How to reach me:
